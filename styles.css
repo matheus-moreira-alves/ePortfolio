@@ -33,22 +33,20 @@ a { color: var(--g-700); }
 
 /* Hero */
 .hero { position: relative; overflow: hidden; min-height: 100svh; display: flex; align-items: center; color: var(--white); background: linear-gradient(160deg, var(--g-950) 0%, var(--g-900) 100%); }
-.grid-bg, .waves { position: absolute; width: 100%; }
-.grid-bg { inset: 0; height: 100%; opacity: .75; }
-.waves { inset: auto 0 0 0; height: 32%; }
-.wave { fill: none; stroke-width: 2.5; vector-effect: non-scaling-stroke; }
-.w1 { stroke: var(--g-300); } .w2 { stroke: var(--r-500); } .w3 { stroke: #f2efe6; }
-.link-base { stroke: rgba(127, 214, 154, .22); stroke-width: 1.5; }
-.flow { stroke: var(--g-300); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1 13; animation: flow 1.6s linear infinite; }
-@keyframes flow { to { stroke-dashoffset: -28; } }
-.trip { animation: flow 1.6s linear infinite, trip 11s ease-in-out infinite; }
-@keyframes trip { 0%, 68%, 100% { stroke: var(--g-300); opacity: 1; } 72%, 92% { stroke: var(--r-500); opacity: .25; } }
-.n1 { fill: var(--r-500); font: 600 14px var(--body); opacity: 0; animation: n1 11s ease-in-out infinite; }
-@keyframes n1 { 0%, 68%, 100% { opacity: 0; } 72%, 92% { opacity: 1; } }
-.node { fill: var(--g-950); stroke: var(--g-300); stroke-width: 2; }
-.node.src { stroke: var(--r-500); }
-.lbl { fill: #cfe3d6; font: 500 13px var(--body); }
-.hero-grid { position: relative; display: grid; grid-template-columns: 1.3fr .8fr; gap: 3rem; align-items: center; padding-block: 7rem 8rem; }
+.scope { position: absolute; inset: auto 0 0 0; height: 230px; display: flex; align-items: center; }
+.wheel { flex: none; width: 230px; height: 230px; margin-left: 1.5rem; }
+.waves { flex: 1; min-width: 0; height: 230px; }
+.c1 { --c: var(--g-300); } .c2 { --c: var(--r-500); } .c3 { --c: #f2efe6; }
+.ring { fill: none; stroke: rgba(127, 214, 154, .35); stroke-width: 1.5; }
+.axis { stroke: rgba(255, 255, 255, .22); stroke-width: 1; stroke-dasharray: 4 6; vector-effect: non-scaling-stroke; }
+.proj { stroke: var(--c); stroke-width: 1; stroke-dasharray: 3 5; opacity: .6; }
+.ph { stroke: var(--c); stroke-width: 3; stroke-linecap: round; }
+.tip { fill: var(--c); }
+.hub { fill: #f2efe6; }
+.plab { fill: var(--c); font: 600 13px var(--body); }
+.wave { fill: none; stroke: var(--c); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.wtip { stroke: var(--c); stroke-width: 10; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.hero-grid { position: relative; display: grid; grid-template-columns: 1.3fr .8fr; gap: 3rem; align-items: center; padding-block: 7rem 15rem; }
 .hero h1 { color: var(--white); font-size: clamp(2.6rem, 6vw, 4.4rem); margin-bottom: 1rem; }
 .hero-title { font-size: clamp(1.15rem, 2.2vw, 1.5rem); font-weight: 500; margin-bottom: .4rem; }
 .hero-sub { color: #cfe3d6; margin-bottom: 1.25rem; }
@@ -141,15 +139,15 @@ a { color: var(--g-700); }
   .menu { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--g-950); padding: .5rem 1.5rem 1rem; }
   .menu.open { display: flex; }
   .menu a { display: block; padding: .8rem 0; border-bottom: 1px solid #1d4a3a; }
-  .hero-grid { grid-template-columns: 1fr; padding-block: 6.5rem 7rem; }
+  .hero-grid { grid-template-columns: 1fr; padding-block: 6.5rem 12rem; }
+  .scope, .waves { height: 160px; }
+  .wheel { width: 160px; height: 160px; margin-left: .5rem; }
   .portrait { justify-self: start; max-width: 240px; }
-  .grid-bg { opacity: .4; }
   .split, .exp, .grid3 { grid-template-columns: 1fr; }
   .section { padding: 4rem 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .flow, .trip, .n1 { animation: none; }
   .reveal { transition: none; }
   .js .reveal { opacity: 1; transform: none; }
   .btn, .card { transition: none; }
