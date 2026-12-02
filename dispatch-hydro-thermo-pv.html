@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dispatch coordonné hydro-thermo-photovoltaïque – Matheus Moreira Alves</title>
+  <meta name="description" content="Projet de recherche au LABSPOT (UFSC) : exploitation de réseaux de transport avec forte production photovoltaïque, contingences N-1 et dispatch coordonné.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="../index.html">M. Moreira Alves</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu" class="menu">
+        <li><a href="../index.html#profil">Profil</a></li>
+        <li><a href="../index.html#formation">Formation</a></li>
+        <li><a href="../index.html#experiences">Expériences</a></li>
+        <li><a href="../index.html#projets">Projets</a></li>
+        <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#entretiens">Entretiens</a></li>
+        <li><a href="../index.html#perspectives">Perspectives</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container">
+        <p class="crumb"><a href="../index.html#projets">← Retour aux projets</a></p>
+        <h1>Dispatch coordonné hydro-thermo-photovoltaïque</h1>
+        <p>Projet de recherche au LABSPOT (UFSC), de septembre 2024 à septembre 2026, financé par une bourse du CNPq.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow prose">
+        <h2>Contexte</h2>
+        <p>L'arrivée massive de centrales photovoltaïques change la façon d'exploiter un réseau de transport : la production varie, elle s'ajoute à un parc hydraulique et thermique existant, et le réseau doit rester sûr à chaque instant. Ce projet cherche à planifier la production de façon économique tout en respectant ces contraintes.</p>
+        <h2>Ce que j'ai traité</h2>
+        <ul>
+          <li><strong>Écoulement de puissance et sécurité :</strong> modélisation de l'exploitation du réseau de transport, avec analyse des contingences N-1 (le réseau doit rester dans ses limites après la perte de n'importe quel élément).</li>
+          <li><strong>Dispatch coordonné :</strong> optimisation de la production hydro-thermo-photovoltaïque sous contraintes de limites de production, rampes, temps minimums de marche/arrêt et limites réseau. Cette dernière famille de contraintes relève de l'<em>unit commitment</em> : décider quelles unités fonctionnent, et quand.</li>
+          <li><strong>Planification et demande :</strong> simulation de la production et de la satisfaction de la demande sur plusieurs périodes (OPF multi-période).</li>
+          <li><strong>Cas réels :</strong> modélisation de centrales PV réelles et analyse des contraintes d'exploitation de sous-systèmes du réseau national brésilien, pour identifier des alternatives sécurisées.</li>
+        </ul>
+        <h2>Outils et méthode</h2>
+        <p>J'ai développé les routines de simulation et d'optimisation sous MATLAB et GAMS, puis réalisé les études numériques et la visualisation des résultats.</p>
+        <ul class="tags"><li>MATLAB</li><li>GAMS</li><li>OPF multi-période</li><li>Unit Commitment</li><li>Contingences N-1</li><li>Optimisation mathématique</li></ul>
+        <h2>Figures</h2>
+        <div class="figs"><figure class="ph wide" data-ph="Schéma du réseau étudié · images/dispatch-1.png"><img src="../images/dispatch-1.png" alt="Schéma du réseau étudié"></figure><figure class="ph wide" data-ph="Résultats du dispatch · images/dispatch-2.png"><img src="../images/dispatch-2.png" alt="Résultats du dispatch"></figure><figure class="ph wide" data-ph="Visualisation des flux · images/dispatch-3.png"><img src="../images/dispatch-3.png" alt="Visualisation des flux"></figure></div>
+        <h2>Suite</h2>
+        <p>Cette recherche a donné lieu à ma première publication scientifique, et le cadre d'optimisation sécurisée est détaillé dans le projet d'outil SC-OPF.</p>
+        <div class="actions"><a class="btn btn-solid" href="publication-cba-2026.html">Voir la publication</a><a class="btn btn-solid" href="sc-opf.html">Voir l'outil SC-OPF</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>Matheus Moreira Alves · Toulouse, France <span id="year"></span></p></div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

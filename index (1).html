@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matheus Moreira Alves – Élève-ingénieur en Génie Électrique</title>
+  <meta name="description" content="Matheus Moreira Alves, élève-ingénieur en génie électrique (double diplôme ENSEEIHT / UFSC), orienté systèmes électriques et intégration des énergies renouvelables. À la recherche d'un stage dans le secteur de l'énergie.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="#accueil">M. Moreira Alves</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu" class="menu">
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#entretiens">Entretiens</a></li>
+        <li><a href="#perspectives">Perspectives</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section id="accueil" class="hero">
+      <!-- Réseau de transport : la puissance circule des centrales vers la charge ; une ligne déclenche périodiquement (critère N-1) -->
+      <svg class="grid-bg" viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+        <line class="flow" x1="690" y1="130" x2="850" y2="210"/>
+        <line class="flow" x1="640" y1="350" x2="850" y2="210"/>
+        <line class="flow" x1="640" y1="350" x2="850" y2="450"/>
+        <line class="flow" x1="700" y1="590" x2="850" y2="450"/>
+        <line class="flow" x1="850" y1="210" x2="1010" y2="120"/>
+        <line class="flow trip" x1="850" y1="210" x2="1030" y2="330"/>
+        <line class="flow" x1="850" y1="450" x2="1030" y2="330"/>
+        <line class="flow" x1="850" y1="450" x2="1010" y2="570"/>
+        <line class="flow" x1="1010" y1="120" x2="1030" y2="330"/>
+        <line class="flow" x1="1030" y1="330" x2="1150" y2="330"/>
+        <line class="flow" x1="1010" y1="570" x2="1150" y2="330"/>
+        <circle class="node src" r="13" cx="690" cy="130"/><circle class="node src" r="13" cx="640" cy="350"/><circle class="node src" r="13" cx="700" cy="590"/>
+        <circle class="node" r="8" cx="850" cy="210"/><circle class="node" r="8" cx="850" cy="450"/><circle class="node" r="8" cx="1010" cy="120"/><circle class="node" r="8" cx="1030" cy="330"/><circle class="node" r="8" cx="1010" cy="570"/><circle class="node" r="11" cx="1150" cy="330"/>
+        <text class="lbl" x="670" y="105">PV</text><text class="lbl" x="590" y="330">Hydro</text><text class="lbl" x="680" y="625">Thermique</text><text class="lbl" x="1118" y="305">Charge</text>
+        <text class="n1" x="935" y="250">N-1</text>
+      </svg>
+      <svg class="waves" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path class="wave w1" d=""/><path class="wave w2" d=""/><path class="wave w3" d=""/></svg>
+      <div class="container hero-grid">
+        <div>
+          <h1>Matheus Moreira Alves</h1>
+          <p class="hero-title">Élève-ingénieur en Génie Électrique</p>
+          <p class="hero-sub">Double diplôme ENSEEIHT &amp; UFSC · Toulouse, France</p>
+          <p class="hero-status">À la recherche d'un stage dans le secteur de l'énergie</p>
+          <div class="hero-links">
+            <a class="btn btn-primary" href="CV_MOREIRA-ALVES.pdf" download>Télécharger mon CV</a>
+            <a class="btn btn-ghost" href="https://linkedin.com/in/matheus-moreira-alves" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/matheus-moreira-alves" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="mailto:matheusmoreiralvs@gmail.com">E-mail</a>
+          </div>
+        </div>
+        <figure class="ph portrait" data-ph="Votre photo · images/matheus.jpg"><img src="images/matheus.jpg" alt="Portrait de Matheus Moreira Alves"></figure>
+      </div>
+    </section>
+
+    <section id="profil" class="section">
+      <div class="container split">
+        <div class="reveal">
+          <h2>Profil</h2>
+          <p>Je suis élève-ingénieur en génie électrique, en double diplôme entre l'Universidade Federal de Santa Catarina (UFSC, Brésil) et Toulouse INP – ENSEEIHT, où je suis la filière Énergie (NRG) dans le cadre du programme BRAFITEC. Mon parcours est orienté vers les systèmes électriques de puissance et l'intégration des énergies renouvelables.</p>
+          <p>À l'UFSC, j'ai travaillé tôt sur deux fronts : le tutorat en physique dès 2023, puis la recherche appliquée au LABSPOT, où j'ai modélisé et optimisé l'exploitation de réseaux de transport avec une forte production photovoltaïque. Le LABSPOT occupe une place importante dans mon parcours : c'est de ce travail qu'est issue ma première publication scientifique.</p>
+          <p>J'ai prolongé cette expérience académique par un stage chez COTESA Engenharia, au contact de l'exploitation d'actifs de puissance et des échanges avec l'opérateur national du réseau (ONS). Je cherche aujourd'hui un stage dans le secteur de l'énergie, pour relier la rigueur de l'optimisation mathématique aux contraintes concrètes de l'exploitation d'un réseau.</p>
+        </div>
+        <figure class="ph sq reveal" data-ph="Photo en situation · images/profil.jpg"><img src="images/profil.jpg" alt="Matheus Moreira Alves en situation"></figure>
+      </div>
+    </section>
+
+    <section id="formation" class="section alt">
+      <div class="container narrow reveal">
+        <h2>Formation</h2>
+        <ol class="timeline">
+          <li><span class="date">Sept. 2026 – Juin 2028</span><h3>Toulouse INP – ENSEEIHT, Toulouse (France)</h3><p>Diplôme d'Ingénieur en Génie Électrique (double diplôme BRAFITEC), filière Énergie (NRG).</p></li>
+          <li><span class="date">Mars 2023 – Déc. 2028</span><h3>Universidade Federal de Santa Catarina – UFSC, Florianópolis (Brésil)</h3><p>Diplôme d'Ingénieur en Génie Électrique (Bacharelado em Engenharia Elétrica). L'UFSC est la base solide de ma formation : c'est là que j'ai fait mes premières expériences de tutorat et de recherche scientifique.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="experiences" class="section">
+      <div class="container narrow">
+        <h2 class="reveal">Expériences professionnelles et de recherche</h2>
+
+        <article class="card feature reveal">
+          <div class="card-head"><h3>Assistant de recherche (boursier CNPq) – LABSPOT, UFSC</h3><span class="date">Sept. 2024 – Sept. 2026</span></div>
+          <p class="meta">Exploitation et optimisation des réseaux · Florianópolis, Brésil</p>
+          <div class="exp">
+            <div>
+              <ul>
+                <li><strong>Modéliser l'exploitation du réseau de transport</strong> avec une production photovoltaïque à grande échelle : écoulement de puissance (répartition des flux sur les lignes), sécurité opérationnelle et contingences N-1, c'est-à-dire la capacité du réseau à rester dans ses limites après la perte de n'importe quel élément.</li>
+                <li><strong>Optimiser le dispatch coordonné hydro-thermo-photovoltaïque</strong> sous contraintes de limites de production, rampes (vitesse de variation de la puissance), temps minimums de marche/arrêt et limites réseau.</li>
+                <li><strong>Simuler la planification de la production</strong> et la satisfaction de la demande, modéliser des centrales PV réelles et analyser les contraintes d'exploitation de sous-systèmes du réseau national brésilien pour identifier des alternatives sécurisées.</li>
+                <li><strong>Développer les routines</strong> de simulation et d'optimisation sous MATLAB et GAMS, puis réaliser les études numériques et la visualisation des résultats.</li>
+              </ul>
+              <p>Ce travail a donné lieu à ma première publication, présentée au CBA 2026.</p>
+              <ul class="tags"><li>MATLAB</li><li>GAMS</li><li>OPF</li><li>Unit Commitment</li><li>N-1</li><li>Photovoltaïque</li></ul>
+              <a class="more" href="projets/dispatch-hydro-thermo-pv.html">Voir le projet de recherche →</a>
+            </div>
+            <div class="media">
+              <img class="logo" src="images/labspot-logo.png" alt="Logo du LABSPOT">
+              <figure class="ph wide" data-ph="Photo du laboratoire · images/labspot-1.jpg"><img src="images/labspot-1.jpg" alt="Le LABSPOT"></figure>
+              <figure class="ph wide" data-ph="Photo d'équipe ou de poster · images/labspot-2.jpg"><img src="images/labspot-2.jpg" alt="L'équipe du LABSPOT"></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-head"><h3>Stagiaire ingénieur – COTESA Engenharia</h3><span class="date">Janv. 2026 – Juin 2026</span></div>
+          <p class="meta">Exploitation d'actifs énergétiques · Florianópolis, Brésil</p>
+          <div class="exp">
+            <div>
+              <ul>
+                <li>Appui à l'<strong>exploitation</strong>, à la planification opérationnelle et au suivi post-opération d'actifs électriques de puissance.</li>
+                <li>Participation à la planification et au suivi des <strong>interventions en postes électriques</strong>, et rédaction de plans de manœuvre (la suite ordonnée d'opérations qui met un équipement hors tension ou le remet en service en sécurité), de consignes d'exploitation et de documents techniques associés.</li>
+                <li>Préparation et soumission des <strong>demandes d'intervention</strong> et des données opérationnelles auprès de l'opérateur national du réseau (ONS), en appui à la sûreté et à la conformité d'exploitation.</li>
+              </ul>
+              <ul class="tags"><li>Exploitation</li><li>Postes électriques</li><li>Plans de manœuvre</li><li>ONS</li></ul>
+            </div>
+            <figure class="ph wide" data-ph="Photo du stage · images/cotesa.jpg"><img src="images/cotesa.jpg" alt="Stage chez COTESA Engenharia"></figure>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-head"><h3>Tuteur académique – Physique I (mécanique classique), UFSC</h3><span class="date">Août 2023 – Juil. 2024</span></div>
+          <p class="meta">Florianópolis, Brésil</p>
+          <p>Accompagnement d'étudiants de premier cycle en ingénierie et sciences dans la résolution de problèmes de mécanique classique et la compréhension des concepts mathématiques et physiques, en séances individuelles et en groupe.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-head"><h3>Président – Interact Club d'Iguatu (parrainé par Rotary International)</h3><span class="date">Juil. 2021 – Juin 2023</span></div>
+          <p class="meta">Engagement associatif · Iguatu, Brésil</p>
+          <p>Direction et coordination d'une équipe de bénévoles pour des projets sociaux et humanitaires à impact local.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projets" class="section alt">
+      <div class="container">
+        <h2 class="reveal">Projets et publication</h2>
+        <div class="grid3">
+          <article class="card reveal">
+            <figure class="ph wide" data-ph="Illustration · images/projet-dispatch.jpg"><img src="images/projet-dispatch.jpg" alt="Dispatch hydro-thermo-photovoltaïque"></figure>
+            <h3>Dispatch coordonné hydro-thermo-PV</h3>
+            <p>Recherche au LABSPOT : écoulement de puissance, contingences N-1 et optimisation multi-période du parc de production.</p>
+            <a class="more" href="projets/dispatch-hydro-thermo-pv.html">Voir le projet →</a>
+          </article>
+          <article class="card reveal">
+            <figure class="ph wide" data-ph="Illustration · images/projet-scopf.jpg"><img src="images/projet-scopf.jpg" alt="Outil SC-OPF"></figure>
+            <h3>Outil SC-OPF sous MATLAB</h3>
+            <p>Écoulement de puissance optimal sécurisé pour un réseau à forte pénétration photovoltaïque, avec rapport d'étude complet.</p>
+            <a class="more" href="projets/sc-opf.html">Voir le projet →</a>
+          </article>
+          <article class="card reveal">
+            <figure class="ph wide" data-ph="Illustration · images/projet-cba.jpg"><img src="images/projet-cba.jpg" alt="Article CBA 2026"></figure>
+            <h3>Publication au CBA 2026</h3>
+            <p>Étude sur la production photovoltaïque maximale sous contraintes de sécurité, présentée au XXVI Congresso Brasileiro de Automática.</p>
+            <a class="more" href="projets/publication-cba-2026.html">Voir la publication →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="competences" class="section">
+      <div class="container narrow reveal">
+        <h2>Compétences</h2>
+        <div class="skill-group"><h3>Programmation &amp; optimisation</h3><ul class="tags"><li>MATLAB</li><li>GAMS</li><li>Python</li><li>C</li><li>Analyse numérique</li><li>Optimisation mathématique</li></ul></div>
+        <div class="skill-group"><h3>Simulation &amp; outils</h3><ul class="tags"><li>Simulink</li><li>PSIM</li><li>AutoCAD</li><li>Logiciels CEPEL</li><li>LaTeX</li><li>Pack Microsoft Office</li><li>Git / GitHub</li></ul></div>
+        <div class="skill-group"><h3>Systèmes électriques</h3><ul class="tags"><li>Études de réseaux</li><li>OPF / SC-OPF</li><li>Contingences N-1</li><li>Dispatch hydro-thermo-PV</li><li>Exploitation de postes</li><li>Plans de manœuvre</li><li>Protection et contrôle-commande</li></ul></div>
+        <div class="skill-group"><h3>Langues</h3>
+          <dl class="langs"><div><dt>Portugais</dt><dd>Natif</dd></div><div><dt>Anglais</dt><dd>B2 · EF SET 57/100, usage professionnel</dd></div><div><dt>Français</dt><dd>B1 · TCF TP, usage professionnel</dd></div></dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="entretiens" class="section alt">
+      <div class="container narrow">
+        <div class="reveal">
+          <h2>Entretiens avec des professionnels</h2>
+          <p>Pour construire mon projet professionnel, j'interroge trois professionnels du secteur de l'énergie qui exercent les métiers vers lesquels je me dirige. Chaque entretien suit le même guide, afin de pouvoir comparer les parcours, les réalités du terrain et les conseils reçus.</p>
+          <h3>Guide d'entretien</h3>
+          <ol class="questions">
+            <li>Comment êtes-vous arrivé(e) à ce poste, et quelle formation vous a le plus servi ?</li>
+            <li>En quoi consiste concrètement une journée type ?</li>
+            <li>Quelles compétences techniques et humaines sont décisives dans votre métier ?</li>
+            <li>Comment l'intégration croissante des énergies renouvelables change-t-elle votre travail ?</li>
+            <li>Quelles sont les difficultés, ou les idées reçues, sur ce métier ?</li>
+            <li>Quels conseils donneriez-vous à un élève-ingénieur qui vise ce secteur ?</li>
+          </ol>
+        </div>
+        <details class="entretien reveal">
+          <summary><figure class="ph" data-ph=""><img src="images/entretien-1.jpg" alt="Premier professionnel interrogé"></figure><span>Entretien 1 · Ingénieur d'études réseaux <span class="todo">(nom, organisation)</span></span><span class="badge">À venir</span></summary>
+          <div class="body"><p><strong>Profil visé :</strong> ingénieur d'études en planification ou exploitation de réseaux de transport.</p><p class="todo">Synthèse de l'entretien et enseignements à ajouter ici.</p></div>
+        </details>
+        <details class="entretien reveal">
+          <summary><figure class="ph" data-ph=""><img src="images/entretien-2.jpg" alt="Deuxième professionnel interrogé"></figure><span>Entretien 2 · Chercheur ou enseignant-chercheur <span class="todo">(nom, organisation)</span></span><span class="badge">À venir</span></summary>
+          <div class="body"><p><strong>Profil visé :</strong> recherche en systèmes électriques, optimisation ou intégration des renouvelables.</p><p class="todo">Synthèse de l'entretien et enseignements à ajouter ici.</p></div>
+        </details>
+        <details class="entretien reveal">
+          <summary><figure class="ph" data-ph=""><img src="images/entretien-3.jpg" alt="Troisième professionnel interrogé"></figure><span>Entretien 3 · Consultant ou ingénieur en énergies renouvelables <span class="todo">(nom, organisation)</span></span><span class="badge">À venir</span></summary>
+          <div class="body"><p><strong>Profil visé :</strong> conseil, développement ou exploitation de projets d'énergies renouvelables.</p><p class="todo">Synthèse de l'entretien et enseignements à ajouter ici.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="perspectives" class="section">
+      <div class="container narrow reveal">
+        <h2>Projet professionnel et perspectives</h2>
+        <h3>À court terme</h3>
+        <p>Consolider ma formation en énergie à l'ENSEEIHT et effectuer un stage dans le secteur électrique ou énergétique, pour confronter mes acquis en modélisation et en optimisation à des enjeux industriels.</p>
+        <h3>À moyen et long terme</h3>
+        <p>Exercer comme ingénieur d'études, consultant ou chercheur dans l'intégration des énergies renouvelables, la planification et l'exploitation des systèmes de transport d'électricité en Europe, au sein d'entreprises et d'opérateurs du secteur. Je souhaite y associer la rigueur mathématique de l'optimisation et la pratique opérationnelle des réseaux.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container narrow reveal">
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li><strong>E-mail :</strong> <a href="mailto:matheusmoreiralvs@gmail.com">matheusmoreiralvs@gmail.com</a></li>
+          <li><strong>Téléphone :</strong> <a href="tel:+33745060711">+33 7 45 06 07 11</a></li>
+          <li><strong>LinkedIn :</strong> <a href="https://linkedin.com/in/matheus-moreira-alves" target="_blank" rel="noopener">linkedin.com/in/matheus-moreira-alves</a></li>
+          <li><strong>GitHub :</strong> <a href="https://github.com/matheus-moreira-alves" target="_blank" rel="noopener">github.com/matheus-moreira-alves</a></li>
+        </ul>
+        <a class="btn btn-solid" href="CV_MOREIRA-ALVES.pdf" download>Télécharger mon CV (PDF)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>Matheus Moreira Alves · Toulouse, France <span id="year"></span></p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

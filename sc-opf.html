@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outil SC-OPF sous MATLAB – Matheus Moreira Alves</title>
+  <meta name="description" content="Outil d'écoulement de puissance optimal sécurisé (SC-OPF) développé sous MATLAB en 2025, avec rapport d'étude.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="../index.html">M. Moreira Alves</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu" class="menu">
+        <li><a href="../index.html#profil">Profil</a></li>
+        <li><a href="../index.html#formation">Formation</a></li>
+        <li><a href="../index.html#experiences">Expériences</a></li>
+        <li><a href="../index.html#projets">Projets</a></li>
+        <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#entretiens">Entretiens</a></li>
+        <li><a href="../index.html#perspectives">Perspectives</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container">
+        <p class="crumb"><a href="../index.html#projets">← Retour aux projets</a></p>
+        <h1>Outil d'écoulement de puissance optimal sécurisé (SC-OPF)</h1>
+        <p>Code exécutable sous MATLAB et rapport d'étude, réalisés en 2025.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow prose">
+        <h2>Objectif</h2>
+        <p>Un écoulement de puissance optimal (OPF) cherche la répartition de production la moins coûteuse qui respecte les limites du réseau. La version « sécurisée » (SC-OPF, pour <em>security-constrained</em>) impose en plus que le réseau reste dans ses limites après la perte de n'importe quel élément : c'est le critère N-1. L'outil simule les contraintes opérationnelles d'un réseau à forte pénétration photovoltaïque afin de minimiser les coûts de production.</p>
+        <h2>Ce que j'ai réalisé</h2>
+        <ul>
+          <li><strong>Un code exécutable sous MATLAB</strong> qui traduit les contraintes d'exploitation en un problème d'optimisation et le résout.</li>
+          <li><strong>Un rapport d'étude complet :</strong> formulation mathématique, méthodologie d'exécution et interprétation des résultats.</li>
+        </ul>
+        <ul class="tags"><li>MATLAB</li><li>OPF / SC-OPF</li><li>Contingences N-1</li><li>Optimisation mathématique</li><li>Analyse numérique</li></ul>
+        <h2>Figures</h2>
+        <div class="figs"><figure class="ph wide" data-ph="Réseau étudié · images/scopf-1.png"><img src="../images/scopf-1.png" alt="Réseau étudié"></figure><figure class="ph wide" data-ph="Coûts et dispatch obtenus · images/scopf-2.png"><img src="../images/scopf-2.png" alt="Coûts et dispatch obtenus"></figure><figure class="ph wide" data-ph="Extrait du code MATLAB · images/scopf-3.png"><img src="../images/scopf-3.png" alt="Extrait du code MATLAB"></figure></div>
+        <h2>Aller plus loin</h2>
+        <p>Cet outil prolonge mes travaux de recherche au LABSPOT sur le dispatch sécurisé.</p>
+        <div class="actions"><a class="btn btn-solid" href="https://github.com/matheus-moreira-alves" target="_blank" rel="noopener">Mon GitHub</a><a class="btn btn-solid" href="dispatch-hydro-thermo-pv.html">Voir le projet de recherche</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>Matheus Moreira Alves · Toulouse, France <span id="year"></span></p></div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>
