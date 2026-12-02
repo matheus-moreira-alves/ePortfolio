@@ -115,3 +115,26 @@ a { color: var(--blue-500); }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* --- Version CV : ajouts --- */
+.hero-status { display: inline-block; margin: 0 0 2rem; padding: .4rem .95rem; border: 1px solid #4a6288; border-radius: 999px; font-size: .95rem; color: #dbe6f6; background: rgba(10, 31, 61, .45); }
+.hero-sub { margin-bottom: 1.25rem; }
+.btn-solid { background: var(--navy-900); color: var(--white); border-color: var(--navy-900); }
+.btn-solid:hover { background: var(--navy-700); border-color: var(--navy-700); }
+.item-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .1rem 1.5rem; }
+.item-head h3 { margin: 0; }
+.item-head .date { display: inline; margin: 0; white-space: nowrap; }
+.meta { color: var(--gray-500); font-size: .95rem; margin: .15rem 0 .6rem; }
+.item ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+.item ul li { margin-bottom: .45rem; }
+.sub-h { margin: 3rem 0 .5rem; font-family: var(--font-head); font-size: 1.4rem; }
+.skill-group + .skill-group { margin-top: 1.75rem; }
+.skill-group .tags { margin: .6rem 0 0; }
+.contact-list { list-style: none; padding: 0; margin: 0 0 1.75rem; }
+.contact-list li { padding: .35rem 0; }
+#perspectives h3 { margin-top: 1.5rem; }
+#perspectives h3:first-of-type { margin-top: 0; }
+@media (max-width: 1000px) {
+  .menu { gap: 1rem; }
+  .menu a { font-size: .88rem; }
+}
