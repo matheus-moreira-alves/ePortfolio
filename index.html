@@ -32,25 +32,23 @@
 
   <main id="contenu">
     <section id="accueil" class="hero">
-      <!-- Réseau de transport : la puissance circule des centrales vers la charge ; une ligne déclenche périodiquement (critère N-1) -->
-      <svg class="grid-bg" viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-        <line class="flow" x1="690" y1="130" x2="850" y2="210"/>
-        <line class="flow" x1="640" y1="350" x2="850" y2="210"/>
-        <line class="flow" x1="640" y1="350" x2="850" y2="450"/>
-        <line class="flow" x1="700" y1="590" x2="850" y2="450"/>
-        <line class="flow" x1="850" y1="210" x2="1010" y2="120"/>
-        <line class="flow trip" x1="850" y1="210" x2="1030" y2="330"/>
-        <line class="flow" x1="850" y1="450" x2="1030" y2="330"/>
-        <line class="flow" x1="850" y1="450" x2="1010" y2="570"/>
-        <line class="flow" x1="1010" y1="120" x2="1030" y2="330"/>
-        <line class="flow" x1="1030" y1="330" x2="1150" y2="330"/>
-        <line class="flow" x1="1010" y1="570" x2="1150" y2="330"/>
-        <circle class="node src" r="13" cx="690" cy="130"/><circle class="node src" r="13" cx="640" cy="350"/><circle class="node src" r="13" cx="700" cy="590"/>
-        <circle class="node" r="8" cx="850" cy="210"/><circle class="node" r="8" cx="850" cy="450"/><circle class="node" r="8" cx="1010" cy="120"/><circle class="node" r="8" cx="1030" cy="330"/><circle class="node" r="8" cx="1010" cy="570"/><circle class="node" r="11" cx="1150" cy="330"/>
-        <text class="lbl" x="670" y="105">PV</text><text class="lbl" x="590" y="330">Hydro</text><text class="lbl" x="680" y="625">Thermique</text><text class="lbl" x="1118" y="305">Charge</text>
-        <text class="n1" x="935" y="250">N-1</text>
-      </svg>
-      <svg class="waves" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path class="wave w1" d=""/><path class="wave w2" d=""/><path class="wave w3" d=""/></svg>
+      <!-- Alternateur triphasé : trois phaseurs à 120° dont la projection verticale engendre les trois tensions, qui se propagent vers la droite -->
+      <div class="scope" aria-hidden="true">
+        <svg class="wheel" viewBox="0 0 230 230">
+          <circle class="ring" cx="115" cy="115" r="80"/>
+          <line class="axis" x1="20" y1="115" x2="230" y2="115"/>
+          <line class="proj c1" x1="115" y1="115" x2="230" y2="115"/><line class="proj c2" x1="115" y1="115" x2="230" y2="115"/><line class="proj c3" x1="115" y1="115" x2="230" y2="115"/>
+          <line class="ph c1" x1="115" y1="115" x2="195" y2="115"/><line class="ph c2" x1="115" y1="115" x2="195" y2="115"/><line class="ph c3" x1="115" y1="115" x2="195" y2="115"/>
+          <circle class="tip c1" r="6" cx="195" cy="115"/><circle class="tip c2" r="6" cx="195" cy="115"/><circle class="tip c3" r="6" cx="195" cy="115"/>
+          <text class="plab c1">Va</text><text class="plab c2">Vb</text><text class="plab c3">Vc</text>
+          <circle class="hub" r="4" cx="115" cy="115"/>
+        </svg>
+        <svg class="waves" viewBox="0 0 1200 230" preserveAspectRatio="none">
+          <line class="axis" x1="0" y1="115" x2="1200" y2="115"/>
+          <path class="wave c1" d=""/><path class="wave c2" d=""/><path class="wave c3" d=""/>
+          <line class="wtip c1" x1="0" y1="115" x2="0" y2="115"/><line class="wtip c2" x1="0" y1="115" x2="0" y2="115"/><line class="wtip c3" x1="0" y1="115" x2="0" y2="115"/>
+        </svg>
+      </div>
       <div class="container hero-grid">
         <div>
           <h1>Matheus Moreira Alves</h1>
