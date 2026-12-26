@@ -8,6 +8,8 @@
   style.textContent = `
     .scope, .hero-grid { pointer-events: none; user-select: none; }
     .hero-grid > * { pointer-events: auto; }
+    .js:not(.slots) figure.ph:not(.ok) { visibility: hidden; }
+    .exp.solo { grid-template-columns: 1fr; }
   `;
   document.head.appendChild(style);
 
@@ -50,14 +52,33 @@
   }, { threshold: 0.12 });
   $$(".reveal").forEach((el) => reveal.observe(el));
 
-  $$(".ph img").forEach((img) => {
-    const ok = () => img.parentNode.classList.add("ok");
-    if (img.complete) { img.naturalWidth ? ok() : img.remove(); }
-    else {
-      img.addEventListener("load", ok);
-      img.addEventListener("error", () => img.remove());
-    }
-  });
+  // Emplacements photo : l'image remplace le cadre ; sans image, le cadre est masqué
+  // (ajoutez ?slots à l'adresse du site pour revoir les cadres vides)
+  const showSlots = /[?&]slots\b/.test(location.search);
+  if (showSlots) document.documentElement.classList.add("slots");
+  const settleSlots = () => {
+    $$("figure.ph").forEach((fig) => {
+      const img = $("img", fig);
+      if (img && img.naturalWidth) {
+        fig.classList.add("ok");
+        const r = img.naturalWidth / img.naturalHeight;
+        if (fig.classList.contains("wide") && r < 1.45) fig.style.aspectRatio = r; // photos carrées ou verticales : pas de rognage
+      } else {
+        if (img) img.remove();
+        if (!showSlots) fig.style.display = "none";
+      }
+    });
+    $$(".exp").forEach((exp) => {
+      const side = exp.children[1];
+      if (!side) return;
+      const visible = side.matches("figure.ph")
+        ? side.style.display !== "none"
+        : $$("figure.ph, img.logo", side).some((n) => n.style.display !== "none");
+      if (!visible) exp.classList.add("solo");
+    });
+  };
+  if (document.readyState === "complete") settleSlots();
+  else window.addEventListener("load", settleSlots);
 
   // ---------------------------------------------------------------
   // Alternateur triphasé : trois phaseurs à 120° ; leur projection verticale
