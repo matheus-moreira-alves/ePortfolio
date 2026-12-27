@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Outil SC-OPF sous MATLAB – Matheus Moreira Alves</title>
-  <meta name="description" content="Outil d'écoulement de puissance optimal sécurisé (SC-OPF) développé sous MATLAB en 2025, avec rapport d'étude.">
+  <meta name="description" content="Outil d'écoulement de puissance optimal sécurisé (SC-OPF) sous contingences N-1 développé sous MATLAB sur un réseau test de 68 nœuds, avec rapport technique.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
@@ -23,6 +23,7 @@
         <li><a href="../index.html#experiences">Expériences</a></li>
         <li><a href="../index.html#projets">Projets</a></li>
         <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#volontariat">Engagement</a></li>
         <li><a href="../index.html#entretiens">Entretiens</a></li>
         <li><a href="../index.html#perspectives">Perspectives</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
@@ -34,24 +35,43 @@
       <div class="container">
         <p class="crumb"><a href="../index.html#projets">← Retour aux projets</a></p>
         <h1>Outil d'écoulement de puissance optimal sécurisé (SC-OPF)</h1>
-        <p>Code exécutable sous MATLAB et rapport d'étude, réalisés en 2025.</p>
+        <p>Modèle exécutable sous MATLAB et rapport technique d'étude sur un réseau test de 68 nœuds, réalisés en 2025 au LABSPOT.</p>
       </div>
     </section>
     <section class="section">
       <div class="container narrow prose">
-        <h2>Objectif</h2>
-        <p>Un écoulement de puissance optimal (OPF) cherche la répartition de production la moins coûteuse qui respecte les limites du réseau. La version « sécurisée » (SC-OPF, pour <em>security-constrained</em>) impose en plus que le réseau reste dans ses limites après la perte de n'importe quel élément : c'est le critère N-1. L'outil simule les contraintes opérationnelles d'un réseau à forte pénétration photovoltaïque afin de minimiser les coûts de production.</p>
-        <h2>Ce que j'ai réalisé</h2>
+        <h2>Problématique et objectif</h2>
+        <p>Un écoulement de puissance optimal (OPF) détermine la répartition de production de moindre coût respectant les limites physiques du réseau. Sa version sécurisée (SC-OPF, pour <em>Security-Constrained OPF</em>) impose en outre le respect du critère <strong>N-1</strong> : le système doit demeurer dans ses limites d'exploitation après la perte de n'importe quel composant. L'outil développé modélise et résout ce problème pour un réseau test de <strong>68 nœuds</strong> à forte pénétration photovoltaïque, afin d'évaluer l'impact des contraintes opérationnelles sur le coût et la sûreté du dispatch.</p>
+
+        <h2>Méthodologie et livrables</h2>
         <ul>
-          <li><strong>Un code exécutable sous MATLAB</strong> qui traduit les contraintes d'exploitation en un problème d'optimisation et le résout.</li>
-          <li><strong>Un rapport d'étude complet :</strong> formulation mathématique, méthodologie d'exécution et interprétation des résultats.</li>
+          <li><strong>Modèle exécutable sous MATLAB :</strong> traduction complète des contraintes d'exploitation — équilibre production-consommation, engagement des unités, rampes, temps minimums de marche/arrêt, limites de flux sur les lignes et contingences N-1 — en un problème d'optimisation résolu numériquement.</li>
+          <li><strong>Rapport technique complet :</strong> présentation de la formulation mathématique, de la méthodologie d'implémentation, des hypothèses de modélisation et de l'analyse comparative des résultats d'exploitation.</li>
         </ul>
-        <ul class="tags"><li>MATLAB</li><li>OPF / SC-OPF</li><li>Contingences N-1</li><li>Optimisation mathématique</li><li>Analyse numérique</li></ul>
+        <ul class="tags"><li>MATLAB</li><li>SC-OPF</li><li>PL / MILP</li><li>Contingences N-1</li><li>Analyse numérique</li></ul>
+
         <h2>Figures</h2>
-        <div class="figs" style="grid-template-columns:1fr"><div><figure class="ph" style="aspect-ratio:1189/748;max-width:760px" data-ph="Figure · images/scopf-1.jpg"><img src="../images/scopf-1.jpg" alt="Formulation mathématique du problème d'optimisation"></figure><p style="font-size:.9rem;color:var(--soft);margin:.4rem 0 1.2rem;max-width:760px">Formulation mathématique : minimisation du coût de production sous contraintes d'équilibre production-consommation, de limites de production liées à l'état de marche des unités, de rampes, de temps minimums de marche et d'arrêt, et de limites de flux sur les lignes.</p></div><div><figure class="ph" style="aspect-ratio:1064/638;max-width:640px" data-ph="Figure · images/scopf-2.jpg"><img src="../images/scopf-2.jpg" alt="Évolution du niveau de charge au cours de la journée pour trois régions"></figure><p style="font-size:.9rem;color:var(--soft);margin:.4rem 0 1.2rem;max-width:640px">Évolution du niveau de charge (en %) au cours de la journée pour trois régions du réseau : Nord, Sud-Est et Nord-Est.</p></div><figure class="ph wide" style="max-width:640px" data-ph="Extrait du code MATLAB · images/scopf-3.jpg"><img src="../images/scopf-3.jpg" alt="Extrait du code MATLAB"></figure></div>
+        <div class="figs figs-stack">
+          <div class="fig-item">
+            <figure class="ph" style="aspect-ratio:1189/748;max-width:760px" data-ph="Figure · images/scopf-1.jpg"><img src="../images/scopf-1.jpg" alt="Formulation mathématique du problème d'optimisation"></figure>
+            <p class="fig-caption" style="max-width:760px">Formulation mathématique : minimisation du coût de production sous contraintes d'équilibre production-consommation, de limites liées à l'état de marche des unités, de rampes, de temps minimums de marche/arrêt et de limites de flux sur les lignes.</p>
+          </div>
+          <div class="fig-item">
+            <figure class="ph" style="aspect-ratio:1064/638;max-width:640px" data-ph="Figure · images/scopf-2.jpg"><img src="../images/scopf-2.jpg" alt="Évolution du niveau de charge au cours de la journée pour trois régions"></figure>
+            <p class="fig-caption" style="max-width:640px">Évolution du niveau de charge (en %) au cours de la journée pour trois régions du réseau : Nord, Sud-Est et Nord-Est.</p>
+          </div>
+          <div class="fig-item">
+            <figure class="ph wide" style="max-width:640px" data-ph="Extrait du code MATLAB · images/scopf-3.jpg"><img src="../images/scopf-3.jpg" alt="Extrait du code MATLAB"></figure>
+          </div>
+        </div>
+
         <h2>Aller plus loin</h2>
-        <p>Cet outil prolonge mes travaux de recherche au LABSPOT sur le dispatch sécurisé.</p>
-        <div class="actions"><a class="btn btn-solid" href="https://github.com/matheus-moreira-alves" target="_blank" rel="noopener">Mon GitHub</a><a class="btn btn-solid" href="dispatch-hydro-thermo-pv.html">Voir le projet de recherche</a></div>
+        <p>Cet outil constitue le socle numérique de mes travaux de recherche au LABSPOT sur le dispatch coordonné et l'intégration photovoltaïque sécurisée.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="https://github.com/matheus-moreira-alves" target="_blank" rel="noopener">Mon GitHub</a>
+          <a class="btn btn-solid" href="dispatch-hydro-thermo-pv.html">Voir le projet de recherche</a>
+          <a class="btn btn-solid" href="publication-cba-2026.html">Voir la publication (CBA 2026)</a>
+        </div>
       </div>
     </section>
   </main>
