@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dispatch coordonné hydro-thermo-photovoltaïque – Matheus Moreira Alves</title>
-  <meta name="description" content="Projet de recherche au LABSPOT (UFSC) : exploitation de réseaux de transport avec forte production photovoltaïque, contingences N-1 et dispatch coordonné.">
+  <meta name="description" content="Projet de recherche au LABSPOT (UFSC) : modélisation PL/MILP, exploitation sécurisée (N-1) et dispatch coordonné hydro-thermo-photovoltaïque sur un réseau de 94 nœuds.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
@@ -23,6 +23,7 @@
         <li><a href="../index.html#experiences">Expériences</a></li>
         <li><a href="../index.html#projets">Projets</a></li>
         <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#volontariat">Engagement</a></li>
         <li><a href="../index.html#entretiens">Entretiens</a></li>
         <li><a href="../index.html#perspectives">Perspectives</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
@@ -34,28 +35,48 @@
       <div class="container">
         <p class="crumb"><a href="../index.html#projets">← Retour aux projets</a></p>
         <h1>Dispatch coordonné hydro-thermo-photovoltaïque</h1>
-        <p>Projet de recherche au LABSPOT (UFSC), de septembre 2024 à septembre 2026, financé par une bourse du CNPq. Ce projet est en lien avec mon rapport final.</p>
+        <p>Projet de recherche mené au LABSPOT (UFSC), d'août 2024 à septembre 2026, financé par une bourse d'initiation scientifique du CNPq.</p>
       </div>
     </section>
     <section class="section">
       <div class="container narrow prose">
-        <h2>Contexte</h2>
-        <p>L'arrivée massive de centrales photovoltaïques change la façon d'exploiter un réseau de transport : la production varie, elle s'ajoute à un parc hydraulique et thermique existant, et le réseau doit rester sûr à chaque instant. Ce projet cherche à planifier la production de façon économique tout en respectant ces contraintes.</p>
-        <h2>Ce que j'ai traité</h2>
+        <h2>Problématique de recherche</h2>
+        <p>L'intégration massive de centrales photovoltaïques modifie profondément l'exploitation des réseaux de transport : la variabilité de la ressource solaire sollicite davantage la flexibilité du parc hydraulique et thermique tout en renforçant les contraintes de congestion et de sécurité. Ce travail vise à formuler et résoudre un problème d'optimisation capable de planifier la production de manière économique, tout en garantissant la sûreté du réseau à chaque pas de temps.</p>
+
+        <h2>Axes de travail</h2>
         <ul>
-          <li><strong>Écoulement de puissance et sécurité :</strong> modélisation de l'exploitation du réseau de transport, avec analyse des contingences N-1 (le réseau doit rester dans ses limites après la perte de n'importe quel élément).</li>
-          <li><strong>Dispatch coordonné :</strong> optimisation de la production hydro-thermo-photovoltaïque sous contraintes de limites de production, rampes, temps minimums de marche/arrêt et limites réseau. Cette dernière famille de contraintes relève de l'<em>unit commitment</em> : décider quelles unités fonctionnent, et quand.</li>
-          <li><strong>Planification et demande :</strong> simulation de la production et de la satisfaction de la demande sur plusieurs périodes (OPF multi-période).</li>
-          <li><strong>Cas réels :</strong> modélisation de centrales PV réelles et analyse des contraintes d'exploitation de sous-systèmes du réseau national brésilien, pour identifier des alternatives sécurisées.</li>
+          <li><strong>Écoulement de puissance et sécurité (N-1) :</strong> modélisation de l'exploitation du réseau de transport avec prise en compte des contingences N-1, assurant le respect des limites techniques après la perte de tout élément du système.</li>
+          <li><strong>Dispatch coordonné et <em>unit commitment</em> :</strong> optimisation conjointe de la production hydro-thermo-photovoltaïque intégrant les contraintes d'engagement des unités thermiques (<em>unit commitment</em> : états marche/arrêt, limites de production, rampes et temps minimums de marche et d'arrêt) ainsi que les limites de flux sur les lignes de transport.</li>
+          <li><strong>Planification multi-période :</strong> simulation de l'équilibre production-consommation sur l'horizon journalier (OPF multi-période) afin de capter les effets dynamiques liés aux variations solaires et de charge.</li>
+          <li><strong>Études sur cas représentatifs :</strong> modélisation de centrales photovoltaïques réelles et simulation sur un réseau test de <strong>94 nœuds</strong> représentatif du sous-système Nord-Est brésilien, pour évaluer l'écrêtage (<em>curtailment</em>) et identifier des alternatives d'exploitation sécurisées.</li>
         </ul>
-        <h2>Outils et méthode</h2>
-        <p>J'ai développé les routines de simulation et d'optimisation sous MATLAB et GAMS, puis réalisé les études numériques et la visualisation des résultats.</p>
-        <ul class="tags"><li>MATLAB</li><li>GAMS</li><li>OPF multi-période</li><li>Unit Commitment</li><li>Contingences N-1</li><li>Optimisation mathématique</li></ul>
-        <h2>Figures</h2>
-        <div class="figs" style="grid-template-columns:1fr"><div><figure class="ph" style="aspect-ratio:1127/834;max-width:640px" data-ph="Figure · images/dispatch-1.jpg"><img src="../images/dispatch-1.jpg" alt="Puissance d'entrée (CC) et de sortie (CA) d'une unité photovoltaïque"></figure><p style="font-size:.9rem;color:var(--soft);margin:.4rem 0 1.2rem;max-width:640px">Puissance d'entrée (CC) et de sortie (CA) d'une unité photovoltaïque au cours d'une journée (Florianópolis, 3 juillet 2024).</p></div><div><figure class="ph" style="aspect-ratio:1363/1163;max-width:640px" data-ph="Figure · images/dispatch-2.jpg"><img src="../images/dispatch-2.jpg" alt="Production photovoltaïque disponible et injectée pour cinq centrales"></figure><p style="font-size:.9rem;color:var(--soft);margin:.4rem 0 1.2rem;max-width:640px">Production photovoltaïque disponible et injectée au cours de la journée pour cinq centrales (Sol do Cerrado, Janaúba, Hélio Valgas, Pirapora, Paracatu). L'écart entre les deux courbes correspond à la production disponible qui n'est pas injectée dans le réseau.</p></div><div><figure class="ph" style="aspect-ratio:1312/760;max-width:640px" data-ph="Figure · images/dispatch-3.jpg"><img src="../images/dispatch-3.jpg" alt="Résultats sous MATLAB au LABSPOT : capacité utilisée et variation de génération par contingence"></figure><p style="font-size:.9rem;color:var(--soft);margin:.4rem 0 1.2rem;max-width:640px">Résultats sous MATLAB au LABSPOT : taux d'occupation de la capacité de chaque centrale selon l'état du réseau (intact et contingences), et variation de génération par contingence par rapport à l'état intact.</p></div></div>
-        <h2>Suite</h2>
-        <p>Cette recherche a donné lieu à ma première publication scientifique, et le cadre d'optimisation sécurisée est détaillé dans le projet d'outil SC-OPF.</p>
-        <div class="actions"><a class="btn btn-solid" href="publication-cba-2026.html">Voir la publication</a><a class="btn btn-solid" href="sc-opf.html">Voir l'outil SC-OPF</a></div>
+
+        <h2>Méthodologie et outils</h2>
+        <p>Le problème est formulé en programmation linéaire et mixte en nombres entiers (<strong>PL / MILP</strong>). J'ai développé les routines de modélisation, d'optimisation et de post-traitement sous <strong>MATLAB</strong> et <strong>GAMS</strong>, puis mené les campagnes de simulation et l'analyse numérique des résultats.</p>
+        <ul class="tags"><li>MATLAB</li><li>GAMS</li><li>PL / MILP</li><li>OPF multi-période</li><li>Unit Commitment</li><li>Contingences N-1</li><li>Réseaux de transport</li></ul>
+
+        <h2>Résultats et figures</h2>
+        <div class="figs figs-stack">
+          <div class="fig-item">
+            <figure class="ph" style="aspect-ratio:1127/834;max-width:640px" data-ph="Figure · images/dispatch-1.jpg"><img src="../images/dispatch-1.jpg" alt="Puissance d'entrée (CC) et de sortie (CA) d'une unité photovoltaïque"></figure>
+            <p class="fig-caption" style="max-width:640px">Puissance d'entrée (CC) et de sortie (CA) d'une unité photovoltaïque au cours d'une journée (Florianópolis, 3 juillet 2024).</p>
+          </div>
+          <div class="fig-item">
+            <figure class="ph" style="aspect-ratio:1363/1163;max-width:640px" data-ph="Figure · images/dispatch-2.jpg"><img src="../images/dispatch-2.jpg" alt="Production photovoltaïque disponible et injectée pour cinq centrales"></figure>
+            <p class="fig-caption" style="max-width:640px">Production photovoltaïque disponible et injectée au cours de la journée pour cinq centrales (Sol do Cerrado, Janaúba, Hélio Valgas, Pirapora, Paracatu). L'écart entre les deux courbes correspond à l'écrêtage (<em>curtailment</em>) imposé par les contraintes du réseau.</p>
+          </div>
+          <div class="fig-item">
+            <figure class="ph" style="aspect-ratio:1312/760;max-width:640px" data-ph="Figure · images/dispatch-3.jpg"><img src="../images/dispatch-3.jpg" alt="Résultats sous MATLAB au LABSPOT : capacité utilisée et variation de génération par contingence"></figure>
+            <p class="fig-caption" style="max-width:640px">Résultats obtenus sous MATLAB au LABSPOT : taux d'occupation de la capacité de chaque centrale selon l'état du réseau (état intact et contingences N-1) et variation de génération par contingence par rapport au cas de base.</p>
+          </div>
+        </div>
+
+        <h2>Valorisation scientifique</h2>
+        <p>Ces travaux de recherche ont conduit à ma première publication scientifique au CBA 2026 ; la mise en œuvre logicielle de l'écoulement de puissance optimal sécurisé est présentée dans la page dédiée à l'outil SC-OPF.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="publication-cba-2026.html">Voir la publication (CBA 2026)</a>
+          <a class="btn btn-solid" href="sc-opf.html">Voir l'outil SC-OPF</a>
+        </div>
       </div>
     </section>
   </main>
