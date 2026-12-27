@@ -152,3 +152,50 @@ a { color: var(--g-700); }
   .js .reveal { opacity: 1; transform: none; }
   .btn, .card { transition: none; }
 }
+
+.interview-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.interview-avatar {
+  width: 64px;
+  height: 64px;
+  min-height: 0;
+  padding: 0;
+  border-radius: 50%;
+  flex: none;
+  overflow: hidden;
+  font-size: 0;
+}
+
+.interview-body h3 {
+  margin: 0;
+}
+
+.interview-role {
+  margin: 0.15rem 0 0;
+  color: var(--soft);
+  font-size: 0.95rem;
+}
+
+.interview-takeaway {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+}
+
+.interview-takeaway:empty {
+  display: none;
+}
+
+.interests-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.interests-list li + li {
+  margin-top: 0.4rem;
+}
